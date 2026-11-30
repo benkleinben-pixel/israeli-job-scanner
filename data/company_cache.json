@@ -1,5 +1,5 @@
 {
-  "_cached_at": "2026-11-29T11:30:25.493760+00:00",
+  "_cached_at": "2026-11-30T12:59:08.959203+00:00",
   "companies": {
     "Motorola Solutions": {
       "category": "Telecommunications",
@@ -338,6 +338,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "Servotronix Motion Control": {
+      "category": "Robotics & Automation",
+      "size": "m",
+      "website": "https://servotronix.cn/",
+      "careers": null,
+      "linkedin": "servotronix",
+      "cities": [
+        "פתח תקווה"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "Flex": {
       "category": "Robotics & Automation",
       "size": "xl",
@@ -534,14 +548,14 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Raicol Crystals": {
-      "category": "Semiconductors",
+    "Lycored": {
+      "category": "Health",
       "size": "m",
-      "website": "https://raicol.com/",
-      "careers": "https://raicol.com/careers",
-      "linkedin": "raicol-crystals",
+      "website": "https://www.lycored.com/",
+      "careers": null,
+      "linkedin": "lycored",
       "cities": [
-        "ראש העין"
+        "באר שבע"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -982,6 +996,20 @@
       "comeetId": "ceva/76.005",
       "breezyId": null
     },
+    "MediWound": {
+      "category": "Health",
+      "size": "m",
+      "website": "https://www.mediwound.com/",
+      "careers": null,
+      "linkedin": "mediwound",
+      "cities": [
+        "יבנה"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "Nokia": {
       "category": "Telecommunications",
       "size": "m",
@@ -1079,6 +1107,20 @@
       "linkedin": "gita-technologies",
       "cities": [
         "הרצליה"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "Carl Zeiss": {
+      "category": "Health",
+      "size": "xl",
+      "website": "https://www.zeiss.com/",
+      "careers": "https://www.zeiss.com/semiconductor-manufacturing-technology/career.html",
+      "linkedin": "zeiss",
+      "cities": [
+        "קיסריה"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -1191,6 +1233,20 @@
       "linkedin": "accenture_israel",
       "cities": [
         "הרצליה"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "Shield.": {
+      "category": "Fintech",
+      "size": "m",
+      "website": "https://www.shieldfc.com/",
+      "careers": null,
+      "linkedin": "shieldcommunicationcompliance",
+      "cities": [
+        "מרחביה (קיבוץ)"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -1323,6 +1379,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "Efficient Finance": {
+      "category": "Productivity",
+      "size": "s",
+      "website": "https://www.ef.biz",
+      "careers": null,
+      "linkedin": "efficient-finance",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "Cardo Systems": {
       "category": "Telecommunications",
       "size": "m",
@@ -1359,20 +1429,6 @@
       "linkedin": "myheritage",
       "cities": [
         "גבעתיים"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "OmniTelecom": {
-      "category": "Telecommunications",
-      "size": "m",
-      "website": "http://www.omnitelecom.com",
-      "careers": null,
-      "linkedin": "omnitelecom",
-      "cities": [
-        "רמת גן"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -1561,20 +1617,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Red Hat": {
-      "category": "Cloud Computing",
-      "size": "l",
-      "website": "https://www.redhat.com",
-      "careers": "https://www.redhat.com/en/jobs",
-      "linkedin": "red-hat",
-      "cities": [
-        "רעננה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Galooli": {
       "category": "Sustainable Technology",
       "size": "l",
@@ -1625,20 +1667,6 @@
       "linkedin": "yahoo",
       "cities": [
         "רמת גן"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Sightec": {
-      "category": "AI/ML",
-      "size": "s",
-      "website": "https://www.sightec.com/",
-      "careers": "https://www.sightec.com/careers/",
-      "linkedin": "sightec",
-      "cities": [
-        "תל אביב-יפו"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -1699,6 +1727,20 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": "netafim/B7.002",
+      "breezyId": null
+    },
+    "Flare": {
+      "category": "Digital Media",
+      "size": "xs",
+      "website": "https://www.flare.stream/",
+      "careers": null,
+      "linkedin": "flare-studios-ltd",
+      "cities": [
+        "קרית אתא"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
       "breezyId": null
     },
     "Powermat Technologies": {
@@ -2002,20 +2044,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Primis": {
-      "category": "Productivity",
-      "size": "m",
-      "website": "https://www.primis.tech/",
-      "careers": null,
-      "linkedin": "primis-um",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Intuit": {
       "category": "Fintech",
       "size": "xl",
@@ -2310,20 +2338,6 @@
       "comeetId": "plus500/A1.00F",
       "breezyId": null
     },
-    "Vital Op": {
-      "category": "Productivity",
-      "size": "xs",
-      "website": "http://vitalop.com",
-      "careers": null,
-      "linkedin": "vital-op",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Riverbed Technology": {
       "category": "AI/ML",
       "size": "s",
@@ -2576,20 +2590,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Wave Guard Technologies": {
-      "category": "Cybersecurity",
-      "size": "xs",
-      "website": "https://waveguardtechnologies.com/",
-      "careers": null,
-      "linkedin": "wave-guard-technologies-ltd-",
-      "cities": [
-        "הרצליה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Candex Technologies": {
       "category": "Fintech",
       "size": "m",
@@ -2786,20 +2786,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Pic-Time": {
-      "category": "Productivity",
-      "size": "m",
-      "website": "https://www.pic-time.com",
-      "careers": "https://www.pic-time.com/careers",
-      "linkedin": "pic-time-ltd",
-      "cities": [
-        "קיסריה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Tipalti": {
       "category": "Fintech",
       "size": "l",
@@ -2840,34 +2826,6 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": "start.io/b2.004",
-      "breezyId": null
-    },
-    "Vi Labs": {
-      "category": "AI/ML",
-      "size": "l",
-      "website": "https://vi.co/",
-      "careers": "https://vi.co/careers/",
-      "linkedin": "vi",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "CrazyLabs": {
-      "category": "Gaming",
-      "size": "l",
-      "website": "https://www.crazylabs.com/",
-      "careers": "https://www.crazylabs.com/careers/",
-      "linkedin": "crazylabs",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
       "breezyId": null
     },
     "Yotpo": {
@@ -2926,20 +2884,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Inovytec Medical Solutions": {
-      "category": "Health",
-      "size": "s",
-      "website": "https://www.inovytec.com/",
-      "careers": null,
-      "linkedin": "inovytec-medical-solutions",
-      "cities": [
-        "רעננה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Fitness22": {
       "category": "Health",
       "size": "s",
@@ -2980,20 +2924,6 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": "moonactive/A2.00C",
-      "breezyId": null
-    },
-    "NoviSign": {
-      "category": "Digital Media",
-      "size": "s",
-      "website": "https://www.novisign.com/",
-      "careers": "https://www.novisign.com/about/careers/",
-      "linkedin": "novisign-digital-signage",
-      "cities": [
-        "כפר סבא"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
       "breezyId": null
     },
     "Smart Shooter": {
@@ -3046,6 +2976,20 @@
       "linkedin": "abbott-",
       "cities": [
         "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "Pazu Games": {
+      "category": "Gaming",
+      "size": "m",
+      "website": "https://pazugames.com/",
+      "careers": null,
+      "linkedin": "pazu-games",
+      "cities": [
+        "רמת ישי"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -3184,6 +3128,20 @@
       "website": "https://corephotonics.com/",
       "careers": "https://corephotonics.com/careers/",
       "linkedin": "corephotonics-ltd",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "Effectivate": {
+      "category": "Productivity",
+      "size": "s",
+      "website": "https://effectivate.com",
+      "careers": null,
+      "linkedin": "effectivate",
       "cities": [
         "תל אביב-יפו"
       ],
@@ -3908,20 +3866,6 @@
       "comeetId": "dealhub/86.005",
       "breezyId": null
     },
-    "EZMEMS": {
-      "category": "IoT",
-      "size": "xs",
-      "website": "https://www.ezmems.com/",
-      "careers": null,
-      "linkedin": "ezmems",
-      "cities": [
-        "קיסריה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Applause": {
       "category": "Productivity",
       "size": "l",
@@ -3964,34 +3908,6 @@
       "comeetId": "gloat/E5.000",
       "breezyId": null
     },
-    "IRONSCALES": {
-      "category": "Cybersecurity",
-      "size": "m",
-      "website": "https://ironscales.com/",
-      "careers": null,
-      "linkedin": "ironscales",
-      "cities": [
-        "רמת גן"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Oversee Travel": {
-      "category": "Productivity",
-      "size": "s",
-      "website": "https://oversee.biz/",
-      "careers": null,
-      "linkedin": "oversee-biz",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Coralogix": {
       "category": "Cloud Computing",
       "size": "l",
@@ -4004,6 +3920,20 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": "coralogix/06.004",
+      "breezyId": null
+    },
+    "Intelligo": {
+      "category": "Productivity",
+      "size": "m",
+      "website": "https://www.intelligo.ai",
+      "careers": null,
+      "linkedin": "intelligo-group",
+      "cities": [
+        "פתח תקווה"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
       "breezyId": null
     },
     "Guesty": {
@@ -4042,20 +3972,6 @@
       "linkedin": "morphisec",
       "cities": [
         "באר שבע"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Pfizer": {
-      "category": "Health",
-      "size": "s",
-      "website": "https://www.pfizer.com/",
-      "careers": "https://www.pfizer.com/about/careers",
-      "linkedin": "pfizer",
-      "cities": [
-        "הרצליה"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -4188,6 +4104,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "Imagry": {
+      "category": "Automotive",
+      "size": "m",
+      "website": "https://www.imagry.co/",
+      "careers": null,
+      "linkedin": "imagry",
+      "cities": [
+        "קרית אתא"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "Duve": {
       "category": "E-commerce & Retail",
       "size": "m",
@@ -4242,6 +4172,20 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": null,
+      "breezyId": null
+    },
+    "Cynet": {
+      "category": "Cybersecurity",
+      "size": "l",
+      "website": "https://www.cynet.com/",
+      "careers": "https://www.cynet.com/careers/",
+      "linkedin": "cynet-security",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": "cynet/33.00D",
       "breezyId": null
     },
     "Cato Networks": {
@@ -4426,20 +4370,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Simploud": {
-      "category": "Cloud Computing",
-      "size": "s",
-      "website": "https://simploud.com/",
-      "careers": null,
-      "linkedin": "simploud",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Sygnia": {
       "category": "Cybersecurity",
       "size": "l",
@@ -4462,20 +4392,6 @@
       "linkedin": "cropx-ltd",
       "cities": [
         "בני ברק"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Foresight Automotive": {
-      "category": "Automotive",
-      "size": "m",
-      "website": "https://www.foresightauto.com/",
-      "careers": null,
-      "linkedin": "foresight-automotive",
-      "cities": [
-        "נס ציונה"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -4516,6 +4432,20 @@
       "website": "https://www.tonkean.com/",
       "careers": "https://www.tonkean.com/careers",
       "linkedin": "tonkean",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "Webiks": {
+      "category": "AI/ML",
+      "size": "m",
+      "website": "https://webiks.com/",
+      "careers": "https://webiks.com/careers",
+      "linkedin": "webiks",
       "cities": [
         "תל אביב-יפו"
       ],
@@ -4580,20 +4510,6 @@
       "comeetId": "aquasec/91.001",
       "breezyId": null
     },
-    "Arbe": {
-      "category": "Automotive",
-      "size": "m",
-      "website": "https://arberobotics.com/",
-      "careers": null,
-      "linkedin": "arbe-robotics",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "DriveNets": {
       "category": "Productivity",
       "size": "l",
@@ -4606,20 +4522,6 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": "drivenets/72.006",
-      "breezyId": null
-    },
-    "ZotaPay": {
-      "category": "Fintech",
-      "size": "m",
-      "website": "https://zotapay.com",
-      "careers": null,
-      "linkedin": "zota-technology",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
       "breezyId": null
     },
     "Holisto": {
@@ -5158,6 +5060,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "Crymbo": {
+      "category": "Fintech",
+      "size": "s",
+      "website": "https://www.crymbo.com/",
+      "careers": null,
+      "linkedin": "crymbo",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "Xsight Labs": {
       "category": "Semiconductors",
       "size": "m",
@@ -5200,20 +5116,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Aquant Technologies": {
-      "category": "AI/ML",
-      "size": "m",
-      "website": "https://www.aquant.ai/",
-      "careers": null,
-      "linkedin": "aquant.io",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Upstream Security": {
       "category": "Cybersecurity",
       "size": "m",
@@ -5248,6 +5150,20 @@
       "website": "https://www.anzu.io/",
       "careers": "https://www.anzu.io/careers",
       "linkedin": "anzuio",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "TG-17 (Bond)": {
+      "category": "Productivity",
+      "size": "m",
+      "website": "https://www.ourbond.com",
+      "careers": "https://www.comeet.com/jobs/bond/D2.00B",
+      "linkedin": "bondpersonalsecurity",
       "cities": [
         "תל אביב-יפו"
       ],
@@ -5475,20 +5391,6 @@
       "linkedin": "starkware",
       "cities": [
         "נתניה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Workiz": {
-      "category": "Productivity",
-      "size": "m",
-      "website": "https://www.workiz.com/",
-      "careers": null,
-      "linkedin": "workizinc",
-      "cities": [
-        "תל אביב-יפו"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -5775,6 +5677,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "Spinomenal": {
+      "category": "Digital Media",
+      "size": "m",
+      "website": "https://www.spinomenal.com",
+      "careers": "https://spinomenal.com/careers/",
+      "linkedin": "spinomenal",
+      "cities": [
+        "רמת גן"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "CaPow Technologies": {
       "category": "Robotics & Automation",
       "size": "s",
@@ -5943,6 +5859,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "Lightrun": {
+      "category": "Productivity",
+      "size": "m",
+      "website": "https://lightrun.com/",
+      "careers": null,
+      "linkedin": "lightruntech",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "GroWings": {
       "category": "Robotics & Automation",
       "size": "s",
@@ -6079,20 +6009,6 @@
       "linkedin": "zscaler",
       "cities": [
         "רמת גן"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Bridgify": {
-      "category": "E-commerce & Retail",
-      "size": "s",
-      "website": "https://www.bridgify.io/",
-      "careers": null,
-      "linkedin": "bridgifytravel",
-      "cities": [
-        "תל אביב-יפו"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -6239,20 +6155,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Shopper.ai": {
-      "category": "Productivity",
-      "size": "s",
-      "website": "https://www.shopperai.ai",
-      "careers": null,
-      "linkedin": "shopper-ai",
-      "cities": [
-        "גבעתיים"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Anecdotes": {
       "category": "Cybersecurity",
       "size": "m",
@@ -6317,20 +6219,6 @@
       "linkedin": "lidwaveil",
       "cities": [
         "ירושלים"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Volumez": {
-      "category": "Cloud Computing",
-      "size": "s",
-      "website": "https://volumez.com/",
-      "careers": "https://volumez.com/careers/",
-      "linkedin": "volumez",
-      "cities": [
-        "תל אביב-יפו"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -6435,20 +6323,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Darrow": {
-      "category": "AI/ML",
-      "size": "m",
-      "website": "https://www.darrow.ai/",
-      "careers": "https://www.darrow.ai/careers/",
-      "linkedin": "darrow-ai",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Bond Sports": {
       "category": "Productivity",
       "size": "s",
@@ -6469,20 +6343,6 @@
       "website": "https://www.voyantis.ai/",
       "careers": "https://www.voyantis.ai/careers",
       "linkedin": "voyantis",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Jiga": {
-      "category": "E-commerce & Retail",
-      "size": "s",
-      "website": "https://jiga.io/",
-      "careers": null,
-      "linkedin": "jiga3d",
       "cities": [
         "תל אביב-יפו"
       ],
@@ -6639,20 +6499,6 @@
       "linkedin": "microsoft",
       "cities": [
         "הרצליה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Visionary.ai": {
-      "category": "Productivity",
-      "size": "s",
-      "website": "https://www.visionary.ai",
-      "careers": "https://www.visionary.ai/join-us",
-      "linkedin": "visionary-ai",
-      "cities": [
-        "ירושלים"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -6925,6 +6771,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "Cyngular Security": {
+      "category": "Cybersecurity",
+      "size": "s",
+      "website": "https://www.cyngular.com/",
+      "careers": null,
+      "linkedin": "cyngular-security",
+      "cities": [
+        "גבעתיים"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "finitiOne": {
       "category": "E-commerce & Retail",
       "size": "s",
@@ -6981,6 +6841,20 @@
       "comeetId": null,
       "breezyId": null
     },
+    "SkyGini": {
+      "category": "Productivity",
+      "size": "xs",
+      "website": "https://www.skygini.com",
+      "careers": null,
+      "linkedin": "skygini",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
     "Pickommerce AI Robotics": {
       "category": "Robotics & Automation",
       "size": "s",
@@ -6989,6 +6863,20 @@
       "linkedin": "pickommerce-ai-robotics",
       "cities": [
         "מיתר"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "AISAP": {
+      "category": "Health",
+      "size": "s",
+      "website": "https://www.aisap.ai/",
+      "careers": null,
+      "linkedin": "aisap.ai",
+      "cities": [
+        "רמת גן"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -7017,6 +6905,20 @@
       "linkedin": "utila-io",
       "cities": [
         "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "Commcrete": {
+      "category": "Telecommunications",
+      "size": "s",
+      "website": "https://commcrete.com/",
+      "careers": null,
+      "linkedin": "commcrete",
+      "cities": [
+        "פארק תעשיות שהם"
       ],
       "greenhouseId": null,
       "leverId": null,
@@ -7079,20 +6981,6 @@
       "comeetId": null,
       "breezyId": null
     },
-    "Guardz": {
-      "category": "Cybersecurity",
-      "size": "m",
-      "website": "https://guardz.com/",
-      "careers": "https://guardz.com/careers/",
-      "linkedin": "guardz",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
     "Appcharge": {
       "category": "Fintech",
       "size": "s",
@@ -7115,683 +7003,6 @@
       "linkedin": "dreamsecurity",
       "cities": [
         "רמת גן"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Vetric Technology": {
-      "category": "Productivity",
-      "size": "xs",
-      "website": "https://vetric.io/",
-      "careers": null,
-      "linkedin": "vetric",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Zafran Security": {
-      "category": "Cybersecurity",
-      "size": "m",
-      "website": "https://www.zafran.io",
-      "careers": "https://www.zafran.io/careers",
-      "linkedin": "zafran-security",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Sweet Security": {
-      "category": "Cybersecurity",
-      "size": "s",
-      "website": "https://www.sweet.security/",
-      "careers": null,
-      "linkedin": "sweet-security",
-      "cities": [
-        "רעננה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Miggo Security": {
-      "category": "Cybersecurity",
-      "size": "s",
-      "website": "https://www.miggo.io/",
-      "careers": null,
-      "linkedin": "miggo-security",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Pointfive": {
-      "category": "Productivity",
-      "size": "s",
-      "website": "https://pointfive.co",
-      "careers": null,
-      "linkedin": "pointfive-us",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "In House Health": {
-      "category": "Health",
-      "size": "s",
-      "website": "https://www.inhouse.health",
-      "careers": null,
-      "linkedin": "in-house-health",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Safebooks": {
-      "category": "Productivity",
-      "size": "s",
-      "website": "https://www.safebooks.ai",
-      "careers": null,
-      "linkedin": "safebooks-ai",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Nominal": {
-      "category": "Productivity",
-      "size": "s",
-      "website": "https://nominal.so/",
-      "careers": null,
-      "linkedin": "nominalinc",
-      "cities": [
-        "ראשון לציון"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": "nominal/E8.003",
-      "breezyId": null
-    },
-    "Lema": {
-      "category": "Cybersecurity",
-      "size": "s",
-      "website": "https://www.lema.ai",
-      "careers": null,
-      "linkedin": "lema-ai",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Ageera Evron General Partner": {
-      "category": "AI/ML",
-      "size": "xs",
-      "website": "https://www.ageera.org/",
-      "careers": null,
-      "linkedin": "ageera-energy-storage-systems",
-      "cities": [
-        "חיפה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Noma Security": {
-      "category": "Cybersecurity",
-      "size": "s",
-      "website": "https://www.nomasec.com",
-      "careers": null,
-      "linkedin": "noma-security",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Apptor": {
-      "category": "E-commerce & Retail",
-      "size": "xs",
-      "website": "https://apptor-ai.com",
-      "careers": null,
-      "linkedin": "apptor-ai",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Falkordb": {
-      "category": "Cloud Computing",
-      "size": "xs",
-      "website": "https://www.falkordb.com/",
-      "careers": null,
-      "linkedin": "falkordb",
-      "cities": [
-        "ראש פינה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Genway": {
-      "category": "Productivity",
-      "size": "xs",
-      "website": "https://www.genway.ai",
-      "careers": "https://www.genway.ai/career",
-      "linkedin": "genwayai",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Draftt": {
-      "category": "Productivity",
-      "size": "xs",
-      "website": "https://www.draftt.io",
-      "careers": null,
-      "linkedin": "draftt",
-      "cities": [
-        "גבעתיים"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Twine": {
-      "category": "Cybersecurity",
-      "size": "s",
-      "website": "https://twinesecurity.com",
-      "careers": null,
-      "linkedin": "twinesecurity",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Majestic Labs": {
-      "category": "Cloud Computing",
-      "size": "xs",
-      "website": "https://majestic-labs.ai",
-      "careers": "mailto:jobs@majestic-labs.ai",
-      "linkedin": "majestic-labs-ai",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Jeen AI": {
-      "category": "Productivity",
-      "size": "s",
-      "website": "https://jeen.ai",
-      "careers": null,
-      "linkedin": "jeen-ai",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Chamelio": {
-      "category": "Productivity",
-      "size": "xs",
-      "website": "https://chamelio.ai",
-      "careers": "https://chamelio.ai/careers-2/",
-      "linkedin": "chamelio",
-      "cities": [
-        "רמת גן"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Israel Shipyards": {
-      "category": "Aerospace",
-      "size": "m",
-      "website": "https://www.israel-shipyards.com/",
-      "careers": null,
-      "linkedin": "israel-shipyards",
-      "cities": [
-        "חיפה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Synergy Cables": {
-      "category": "Telecommunications",
-      "size": "s",
-      "website": "https://www.synergy-cables.com/",
-      "careers": null,
-      "linkedin": "synergy-cables-ltd",
-      "cities": [
-        "שדרות"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Israel Aerospace Industries": {
-      "category": "Aerospace",
-      "size": "l",
-      "website": "https://www.iai.co.il/",
-      "careers": "https://www.iai.co.il/about/working-at-iai",
-      "linkedin": "iai",
-      "cities": [
-        "לוד",
-        "יהוד-מונסון",
-        "אשדוד",
-        "באר שבע",
-        "באר יעקב",
-        "ירושלים"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "ICL": {
-      "category": "Sustainable Technology",
-      "size": "l",
-      "website": "https://www.icl-group.com/",
-      "careers": "https://careers.icl-group.com/",
-      "linkedin": "icl-group",
-      "cities": [
-        "באר שבע"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "KLA": {
-      "category": "Robotics & Automation",
-      "size": "l",
-      "website": "https://www.kla.com/",
-      "careers": "https://www.kla.com/careers",
-      "linkedin": "klacorp",
-      "cities": [
-        "מגדל העמק"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "DRS RADA Technologies": {
-      "category": "Aerospace",
-      "size": "l",
-      "website": "https://www.rada.com",
-      "careers": "https://www.drsrada.com/careers",
-      "linkedin": "drsradatechnologies",
-      "cities": [
-        "נתניה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "TAT Technologies": {
-      "category": "Aerospace",
-      "size": "l",
-      "website": "https://tat-technologies.com/",
-      "careers": "https://tat-technologies.com/careers/",
-      "linkedin": "tat-technologies-group",
-      "cities": [
-        "קריית גת"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "NICE": {
-      "category": "Cybersecurity",
-      "size": "l",
-      "website": "https://www.nice.com/",
-      "careers": "https://www.nice.com/careers",
-      "linkedin": "nice-systems",
-      "cities": [
-        "רעננה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "IMCO Industries": {
-      "category": "Cybersecurity",
-      "size": "l",
-      "website": "https://www.imco-ind.com",
-      "careers": "https://imco-ind.com/careers/",
-      "linkedin": "imco-industried-ltd.",
-      "cities": [
-        "נשר"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "BMC Software": {
-      "category": "AI/ML",
-      "size": "l",
-      "website": "https://www.bmc.com/",
-      "careers": "https://www.bmc.com/careers/careers.html",
-      "linkedin": "bmc-software",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Gilat Satellite Networks": {
-      "category": "Telecommunications",
-      "size": "l",
-      "website": "https://gilat.com/",
-      "careers": "https://gilat.com/career/",
-      "linkedin": "gilat-satellite-networks",
-      "cities": [
-        "פתח תקווה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": "gilat/39.005",
-      "breezyId": null
-    },
-    "Verifone": {
-      "category": "Telecommunications",
-      "size": "l",
-      "website": "https://verifone.com/",
-      "careers": null,
-      "linkedin": "verifone",
-      "cities": [
-        "ראש העין"
-      ],
-      "greenhouseId": "verifone",
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Thales": {
-      "category": "Cybersecurity",
-      "size": "m",
-      "website": "https://www.thalesgroup.com",
-      "careers": "https://careers.thalesgroup.com/global/en/home",
-      "linkedin": "thales",
-      "cities": [
-        "פתח תקווה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Silicom": {
-      "category": "Telecommunications",
-      "size": "l",
-      "website": "https://www.silicom-usa.com",
-      "careers": null,
-      "linkedin": "silicom",
-      "cities": [
-        "כפר סבא"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Tower Semiconductor": {
-      "category": "Semiconductors",
-      "size": "l",
-      "website": "https://towersemi.com/",
-      "careers": "https://careers.towersemi.com/",
-      "linkedin": "tower-semiconductor",
-      "cities": [
-        "מגדל העמק"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Rafael Advanced Defense Systems": {
-      "category": "Aerospace",
-      "size": "l",
-      "website": "https://www.rafael.co.il/",
-      "careers": null,
-      "linkedin": "rafael-advanced-defense-systems-official",
-      "cities": [
-        "חיפה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Lumenis": {
-      "category": "Health",
-      "size": "l",
-      "website": "https://lumenis.com/",
-      "careers": null,
-      "linkedin": "lumenis",
-      "cities": [
-        "יוקנעם עילית"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": "lumenis/A1.00C",
-      "breezyId": null
-    },
-    "Check Point Software Technologies": {
-      "category": "Cybersecurity",
-      "size": "l",
-      "website": "https://www.checkpoint.com/",
-      "careers": "https://careers.checkpoint.com/",
-      "linkedin": "check-point-software-technologies",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Elbit Systems": {
-      "category": "Aerospace",
-      "size": "l",
-      "website": "https://elbitsystems.com/",
-      "careers": null,
-      "linkedin": "elbit-systems-ltd",
-      "cities": [
-        "חיפה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "ACS Motion Control": {
-      "category": "Robotics & Automation",
-      "size": "m",
-      "website": "https://www.acsmotioncontrol.com/",
-      "careers": "https://acsmotioncontrol.com/careers/",
-      "linkedin": "acs-motion-control",
-      "cities": [
-        "יקנעם עילית"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": "ACS/14.000",
-      "breezyId": null
-    },
-    "RADCOM": {
-      "category": "Telecommunications",
-      "size": "l",
-      "website": "https://radcom.com/",
-      "careers": null,
-      "linkedin": "radcom",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "ADAMA Agricultural Solutions": {
-      "category": "Health",
-      "size": "l",
-      "website": "https://www.adama.com/",
-      "careers": "https://www.adama.com/en/careers",
-      "linkedin": "adama-ltd",
-      "cities": [
-        "באר שבע"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "AudioCodes": {
-      "category": "Telecommunications",
-      "size": "l",
-      "website": "https://www.audiocodes.com/",
-      "careers": "https://www.audiocodes.com/careers",
-      "linkedin": "audiocodes",
-      "cities": [
-        "ראש העין"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Radware": {
-      "category": "Cybersecurity",
-      "size": "l",
-      "website": "https://www.radware.com/",
-      "careers": "https://www.radware.com/careers/",
-      "linkedin": "radware",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Johnson & Johnson": {
-      "category": "Health",
-      "size": "xl",
-      "website": "https://www.jnj.com/",
-      "careers": "https://www.careers.jnj.com/",
-      "linkedin": "johnson-&-johnson",
-      "cities": [
-        "שפיים"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "AT&T": {
-      "category": "Telecommunications",
-      "size": "xl",
-      "website": "https://il.att.com/",
-      "careers": "https://www.att.jobs/",
-      "linkedin": "at-t-israel-r-d-center",
-      "cities": [
-        "קריית שדה התעופה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Samsung Semiconductors": {
-      "category": "Semiconductors",
-      "size": "xl",
-      "website": "https://www.samsung.com",
-      "careers": "https://semiconductor.samsung.com/about-us/careers/",
-      "linkedin": "samsungsemiconductor",
-      "cities": [
-        "תל אביב-יפו"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "ARM": {
-      "category": "Semiconductors",
-      "size": "m",
-      "website": "https://www.arm.com",
-      "careers": null,
-      "linkedin": "arm",
-      "cities": [
-        "רעננה"
-      ],
-      "greenhouseId": null,
-      "leverId": null,
-      "comeetId": null,
-      "breezyId": null
-    },
-    "Mego Afek": {
-      "category": "Health",
-      "size": "m",
-      "website": "https://www.megoafek.com",
-      "careers": "https://www.megoafek.com/career",
-      "linkedin": "mego-afek-ac-ltd",
-      "cities": [
-        "אפק"
       ],
       "greenhouseId": null,
       "leverId": null,
