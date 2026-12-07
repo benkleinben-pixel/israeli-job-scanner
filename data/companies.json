@@ -180,14 +180,14 @@
       "תל אביב-יפו"
     ]
   },
-  "Novo Nordisk": {
+  "Padagis": {
     "category": "Health",
-    "size": "xl",
-    "website": "https://www.novonordisk.com/",
-    "careers": "https://www.novonordisk.com/careers.html",
-    "linkedin": "novo-nordisk",
+    "size": "l",
+    "website": "https://www.padagis.com/",
+    "careers": "https://www.padagis.com/careers/",
+    "linkedin": "padagis-llc",
     "cities": [
-      "כפר סבא"
+      "שוהם"
     ]
   },
   "Surecomp": {
@@ -208,16 +208,6 @@
     "linkedin": "sodastream-international-ltd-",
     "cities": [
       "כפר סבא"
-    ]
-  },
-  "IBM": {
-    "category": "AI/ML",
-    "size": "l",
-    "website": "https://www.ibm.com/",
-    "careers": "https://www.ibm.com/careers",
-    "linkedin": "ibm",
-    "cities": [
-      "פתח תקווה"
     ]
   },
   "Kamada": {
@@ -458,6 +448,16 @@
     "linkedin": "abra-it",
     "cities": [
       "רעננה"
+    ]
+  },
+  "Aeronautics": {
+    "category": "Aerospace",
+    "size": "l",
+    "website": "https://www.aeronautics-sys.com/",
+    "careers": null,
+    "linkedin": "aeronautics",
+    "cities": [
+      "יבנה"
     ]
   },
   "ScanMaster Systems": {
@@ -835,6 +835,16 @@
       "רחובות"
     ]
   },
+  "NetApp": {
+    "category": "Cloud Computing",
+    "size": "m",
+    "website": "https://www.netapp.com/",
+    "careers": "https://careers.netapp.com/",
+    "linkedin": "netapp",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
   "Earnix": {
     "category": "Fintech",
     "size": "l",
@@ -995,6 +1005,16 @@
       "גבעתיים"
     ]
   },
+  "OmniTelecom": {
+    "category": "Telecommunications",
+    "size": "m",
+    "website": "http://www.omnitelecom.com",
+    "careers": null,
+    "linkedin": "omnitelecom",
+    "cities": [
+      "רמת גן"
+    ]
+  },
   "Commtact": {
     "category": "Telecommunications",
     "size": "m",
@@ -1073,16 +1093,6 @@
     "linkedin": "varonis",
     "cities": [
       "הרצליה"
-    ]
-  },
-  "Tufin": {
-    "category": "Cybersecurity",
-    "size": "l",
-    "website": "https://www.tufin.com/",
-    "careers": "https://www.tufin.com/careers",
-    "linkedin": "tufin-technologies",
-    "cities": [
-      "תל אביב-יפו"
     ]
   },
   "Nayax": {
@@ -1482,16 +1492,6 @@
       "פתח תקווה"
     ]
   },
-  "AstraZeneca": {
-    "category": "Health",
-    "size": "m",
-    "website": "https://www.astrazeneca.com/",
-    "careers": "https://careers.astrazeneca.com/",
-    "linkedin": "astrazeneca",
-    "cities": [
-      "כפר סבא"
-    ]
-  },
   "Stampli": {
     "category": "Fintech",
     "size": "l",
@@ -1672,16 +1672,6 @@
       "ירושלים"
     ]
   },
-  "Medasense Biometrics": {
-    "category": "Health",
-    "size": "s",
-    "website": "https://medasense.com/",
-    "careers": null,
-    "linkedin": "medasense-biometrics-ltd-",
-    "cities": [
-      "רמת גן"
-    ]
-  },
   "Ino Vision": {
     "category": "E-commerce & Retail",
     "size": "xs",
@@ -1690,16 +1680,6 @@
     "linkedin": "seatylock-ino-vision-ltd",
     "cities": [
       "תל אביב-יפו"
-    ]
-  },
-  "ControlUp": {
-    "category": "Productivity",
-    "size": "l",
-    "website": "https://www.controlup.com/",
-    "careers": "https://www.controlup.com/company/careers/",
-    "linkedin": "controlup-technology",
-    "cities": [
-      "ראשון לציון"
     ]
   },
   "GlassesUSA": {
@@ -1872,16 +1852,6 @@
       "תל אביב-יפו"
     ]
   },
-  "Playtika": {
-    "category": "Gaming",
-    "size": "l",
-    "website": "https://www.playtika.com/",
-    "careers": "https://www.playtika.com/careers/",
-    "linkedin": "playtika",
-    "cities": [
-      "הרצליה"
-    ]
-  },
   "Meta": {
     "category": "Digital Media",
     "size": "xl",
@@ -2052,6 +2022,16 @@
       "פתח תקווה"
     ]
   },
+  "Safer Place": {
+    "category": "Cybersecurity",
+    "size": "s",
+    "website": "https://saferplace.com/",
+    "careers": null,
+    "linkedin": "safer-place-ltd-",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
   "GeoEdge": {
     "category": "Cybersecurity",
     "size": "m",
@@ -2162,16 +2142,6 @@
       "קרית אונו"
     ]
   },
-  "ryze beyond": {
-    "category": "AdTech",
-    "size": "m",
-    "website": "https://ryzebeyond.com/",
-    "careers": null,
-    "linkedin": "ryzebeyond",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
   "Vectorious Medical Technologies": {
     "category": "Health",
     "size": "m",
@@ -2200,16 +2170,6 @@
     "linkedin": "jifiti",
     "cities": [
       "לוד"
-    ]
-  },
-  "Redwood International Sports": {
-    "category": "Cloud Computing",
-    "size": "m",
-    "website": "https://redwoodinternationalsports.com/en",
-    "careers": "https://redwoodinternationalsports.com/en/Home/OpenJobs",
-    "linkedin": "redwood-international-sports",
-    "cities": [
-      "פתח תקווה"
     ]
   },
   "AppsFlyer": {
@@ -2270,6 +2230,26 @@
     "linkedin": "augury-systems",
     "cities": [
       "חיפה"
+    ]
+  },
+  "MoovingON": {
+    "category": "Cloud Computing",
+    "size": "s",
+    "website": "https://www.moovingon.com/",
+    "careers": "https://www.moovingon.com/jobs/",
+    "linkedin": "moovingon",
+    "cities": [
+      "נשר"
+    ]
+  },
+  "Inuitive": {
+    "category": "AI/ML",
+    "size": "m",
+    "website": "https://www.inuitive-tech.com/",
+    "careers": "https://www.inuitive-tech.com/careers/",
+    "linkedin": "inuitive",
+    "cities": [
+      "רעננה"
     ]
   },
   "HyperGuest": {
@@ -2434,16 +2414,6 @@
       "מודיעין-מכבים-רעות"
     ]
   },
-  "Spectrum Dynamics Medical": {
-    "category": "Health",
-    "size": "m",
-    "website": "https://spectrum-dynamics.com/",
-    "careers": "https://spectrum-dynamics.com/careers/",
-    "linkedin": "spectrum-dynamics",
-    "cities": [
-      "קיסריה"
-    ]
-  },
   "BrandShield": {
     "category": "Cybersecurity",
     "size": "m",
@@ -2544,26 +2514,6 @@
       "תל אביב-יפו"
     ]
   },
-  "MASSIVit 3D Printing Technologies": {
-    "category": "Productivity",
-    "size": "m",
-    "website": "https://www.massivit3d.com/",
-    "careers": null,
-    "linkedin": "massivit3d",
-    "cities": [
-      "לוד"
-    ]
-  },
-  "Simplex Mapping Solutions": {
-    "category": "IoT",
-    "size": "s",
-    "website": "https://simplex3d.co.il",
-    "careers": null,
-    "linkedin": "simplex3d",
-    "cities": [
-      "הרצליה"
-    ]
-  },
   "KayHut": {
     "category": "Cybersecurity",
     "size": "m",
@@ -2652,16 +2602,6 @@
     "linkedin": null,
     "cities": [
       "יקנעם עילית"
-    ]
-  },
-  "CHEQ": {
-    "category": "Cybersecurity",
-    "size": "l",
-    "website": "https://cheq.ai/",
-    "careers": "https://cheq.ai/careers/",
-    "linkedin": "cheq-ai",
-    "cities": [
-      "תל אביב-יפו"
     ]
   },
   "Bulwarx": {
@@ -2774,14 +2714,14 @@
       "תל אביב-יפו"
     ]
   },
-  "Oversee Travel": {
-    "category": "Productivity",
-    "size": "s",
-    "website": "https://oversee.biz/",
+  "IRONSCALES": {
+    "category": "Cybersecurity",
+    "size": "m",
+    "website": "https://ironscales.com/",
     "careers": null,
-    "linkedin": "oversee-biz",
+    "linkedin": "ironscales",
     "cities": [
-      "תל אביב-יפו"
+      "רמת גן"
     ]
   },
   "Coralogix": {
@@ -2934,16 +2874,6 @@
       null
     ]
   },
-  "Nexar": {
-    "category": "Automotive",
-    "size": "m",
-    "website": "https://www.getnexar.com/",
-    "careers": null,
-    "linkedin": "nexar-inc-",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
   "Sharegain": {
     "category": "Fintech",
     "size": "m",
@@ -2982,16 +2912,6 @@
     "linkedin": "copyleaks",
     "cities": [
       "קרית שמונה"
-    ]
-  },
-  "Maelys Cosmetics": {
-    "category": "E-commerce & Retail",
-    "size": "m",
-    "website": "https://www.maelyscosmetics.com/",
-    "careers": null,
-    "linkedin": "maelyscosmetics",
-    "cities": [
-      "תל אביב-יפו"
     ]
   },
   "Neema": {
@@ -3064,16 +2984,6 @@
       "תל אביב-יפו"
     ]
   },
-  "EasySend": {
-    "category": "Productivity",
-    "size": "m",
-    "website": "https://easysend.io",
-    "careers": null,
-    "linkedin": "easysend",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
   "MDClone": {
     "category": "Health",
     "size": "m",
@@ -3104,14 +3014,14 @@
       "Tel Aviv-Yafo"
     ]
   },
-  "CropX": {
-    "category": "AI/ML",
-    "size": "m",
-    "website": "https://cropx.com/",
-    "careers": "https://cropx.com/careers/",
-    "linkedin": "cropx-ltd",
+  "Arbox": {
+    "category": "Productivity",
+    "size": "s",
+    "website": "https://arboxapp.com",
+    "careers": null,
+    "linkedin": "arbox",
     "cities": [
-      "בני ברק"
+      "תל אביב-יפו"
     ]
   },
   "HiBob": {
@@ -3144,12 +3054,42 @@
       "תל אביב-יפו"
     ]
   },
+  "Webiks": {
+    "category": "AI/ML",
+    "size": "m",
+    "website": "https://webiks.com/",
+    "careers": "https://webiks.com/careers",
+    "linkedin": "webiks",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
+  "Mize": {
+    "category": "E-commerce & Retail",
+    "size": "m",
+    "website": "https://mize.tech",
+    "careers": null,
+    "linkedin": "mizetech",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
   "Cross River Technologies": {
     "category": "Fintech",
     "size": "m",
     "website": "https://www.crossriver.com/",
     "careers": "https://www.crossriver.com/careers",
     "linkedin": null,
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
+  "Bringoz Technologies": {
+    "category": "Robotics & Automation",
+    "size": "m",
+    "website": "https://www.bringoz.com/",
+    "careers": "https://www.bringoz.com/careers/",
+    "linkedin": "bringoz",
     "cities": [
       "תל אביב-יפו"
     ]
@@ -3204,32 +3144,12 @@
       "תל אביב-יפו"
     ]
   },
-  "Salt Security": {
-    "category": "Cybersecurity",
-    "size": "m",
-    "website": "https://salt.security/",
-    "careers": null,
-    "linkedin": "saltsecurity",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
   "Mixtiles": {
     "category": "E-commerce & Retail",
     "size": "m",
     "website": "https://www.mixtiles.com/",
     "careers": null,
     "linkedin": "mixtiles",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Razor Labs": {
-    "category": "AI/ML",
-    "size": "s",
-    "website": "https://www.razor-labs.com/",
-    "careers": "https://www.razor-labs.com/careers/",
-    "linkedin": "razor-technologies-inc",
     "cities": [
       "תל אביב-יפו"
     ]
@@ -3314,16 +3234,6 @@
       "תל אביב-יפו"
     ]
   },
-  "AirSEM": {
-    "category": "IoT",
-    "size": "xs",
-    "website": "https://airsemtech.com",
-    "careers": null,
-    "linkedin": "airsem-technologies",
-    "cities": [
-      "רחובות"
-    ]
-  },
   "Papaya Global": {
     "category": "Productivity",
     "size": "l",
@@ -3332,6 +3242,16 @@
     "linkedin": "papaya-global",
     "cities": [
       "הרצליה"
+    ]
+  },
+  "Rail Vision": {
+    "category": "AI/ML",
+    "size": "m",
+    "website": "https://railvision.io/",
+    "careers": "https://railvision.io/careers/",
+    "linkedin": "rail-vision",
+    "cities": [
+      "רעננה"
     ]
   },
   "Sunbit": {
@@ -3475,6 +3395,26 @@
       "תל אביב-יפו"
     ]
   },
+  "DormoTech Medical": {
+    "category": "Health",
+    "size": "xs",
+    "website": "https://www.dormotech.com/",
+    "careers": null,
+    "linkedin": "dormotech",
+    "cities": [
+      "עפולה"
+    ]
+  },
+  "Kissterra": {
+    "category": "AdTech",
+    "size": "m",
+    "website": "https://kissterra.com/",
+    "careers": "https://kissterra.com/careers",
+    "linkedin": "kissterra",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
   "Bites": {
     "category": "Productivity",
     "size": "s",
@@ -3518,16 +3458,6 @@
       "קיסריה"
     ]
   },
-  "Easy": {
-    "category": "E-commerce & Retail",
-    "size": "m",
-    "website": "https://easy.co.il/en/",
-    "careers": null,
-    "linkedin": "easy.co.il",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
   "Spear": {
     "category": "Aerospace",
     "size": "s",
@@ -3546,16 +3476,6 @@
     "linkedin": "dustphotonics",
     "cities": [
       "מודיעין מכבים רעות"
-    ]
-  },
-  "Crymbo": {
-    "category": "Fintech",
-    "size": "s",
-    "website": "https://www.crymbo.com/",
-    "careers": null,
-    "linkedin": "crymbo",
-    "cities": [
-      "תל אביב-יפו"
     ]
   },
   "Xsight Labs": {
@@ -3596,16 +3516,6 @@
     "linkedin": "upstream-security",
     "cities": [
       "הרצליה"
-    ]
-  },
-  "Wematch.live": {
-    "category": "Fintech",
-    "size": "m",
-    "website": "https://wematch.live/",
-    "careers": null,
-    "linkedin": "wematch.live",
-    "cities": [
-      "תל אביב-יפו"
     ]
   },
   "Anzu.io": {
@@ -3654,6 +3564,16 @@
     "website": "https://www.letsdeel.com/",
     "careers": "https://www.deel.com/careers",
     "linkedin": "deel",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
+  "Nexite": {
+    "category": "E-commerce & Retail",
+    "size": "m",
+    "website": "https://nexite.io/",
+    "careers": null,
+    "linkedin": "nexiteio",
     "cities": [
       "תל אביב-יפו"
     ]
@@ -3719,16 +3639,6 @@
       "תל אביב-יפו"
     ]
   },
-  "Directeam": {
-    "category": "Productivity",
-    "size": "s",
-    "website": "https://directeam.io",
-    "careers": "https://www.comeet.com/jobs/directeam/29.008",
-    "linkedin": "directeam-cloud",
-    "cities": [
-      "גבעתיים"
-    ]
-  },
   "AI21 Labs": {
     "category": "AI/ML",
     "size": "l",
@@ -3789,16 +3699,6 @@
       "תל אביב-יפו"
     ]
   },
-  "Lynxight": {
-    "category": "Productivity",
-    "size": "s",
-    "website": "https://lynxight.com",
-    "careers": "https://lynxight.com/jobs-1/",
-    "linkedin": "lynxight",
-    "cities": [
-      "Yokne'am Illit"
-    ]
-  },
   "Melio": {
     "category": "Fintech",
     "size": "l",
@@ -3807,6 +3707,16 @@
     "linkedin": "meliopayments",
     "cities": [
       "תל אביב-יפו"
+    ]
+  },
+  "4Cast": {
+    "category": "Cybersecurity",
+    "size": "s",
+    "website": "https://4cast-solutions.com",
+    "careers": null,
+    "linkedin": "4cast-ai",
+    "cities": [
+      "פתח תקווה"
     ]
   },
   "Parallel Wireless": {
@@ -3969,16 +3879,6 @@
       "תל אביב-יפו"
     ]
   },
-  "Tomorrow.io": {
-    "category": "Sustainable Technology",
-    "size": "m",
-    "website": "https://www.tomorrow.io/",
-    "careers": "https://www.tomorrow.io/careers/",
-    "linkedin": "tomorrow-io",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
   "Spinomenal": {
     "category": "Digital Media",
     "size": "m",
@@ -4079,6 +3979,46 @@
       "תל אביב-יפו"
     ]
   },
+  "nT-Tao": {
+    "category": "Sustainable Technology",
+    "size": "s",
+    "website": "https://www.nt-tao.com/",
+    "careers": null,
+    "linkedin": "nt-tao",
+    "cities": [
+      "הוד השרון"
+    ]
+  },
+  "Tasq Technologies": {
+    "category": "Productivity",
+    "size": "s",
+    "website": "https://www.tasq.ai/",
+    "careers": null,
+    "linkedin": "tasq-ai",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
+  "Lightrun": {
+    "category": "Productivity",
+    "size": "m",
+    "website": "https://lightrun.com/",
+    "careers": null,
+    "linkedin": "lightruntech",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
+  "GroWings": {
+    "category": "Robotics & Automation",
+    "size": "s",
+    "website": "https://www.growings.com",
+    "careers": null,
+    "linkedin": "growings-ltd",
+    "cities": [
+      "קדימה צורן"
+    ]
+  },
   "ONE ZERO Digital Bank": {
     "category": "Fintech",
     "size": "l",
@@ -4115,6 +4055,16 @@
     "website": "https://zeronetworks.com/",
     "careers": null,
     "linkedin": "zeronetworks",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
+  "Second Nature AI": {
+    "category": "AI/ML",
+    "size": "s",
+    "website": "https://secondnature.ai/",
+    "careers": null,
+    "linkedin": "second-nature-ai",
     "cities": [
       "תל אביב-יפו"
     ]
@@ -4191,14 +4141,14 @@
       "תל אביב-יפו"
     ]
   },
-  "Moovit": {
-    "category": "Telecommunications",
+  "Mitiga": {
+    "category": "Cybersecurity",
     "size": "m",
-    "website": "http://moovitapp.com",
+    "website": "https://www.mitiga.io/",
     "careers": null,
-    "linkedin": "moovit",
+    "linkedin": "mitiga-io",
     "cities": [
-      "רחובות"
+      "תל אביב-יפו"
     ]
   },
   "Justt": {
@@ -4309,26 +4259,6 @@
     "linkedin": "elastic-co",
     "cities": [
       "תל אביב-יפו"
-    ]
-  },
-  "Hypercore": {
-    "category": "Fintech",
-    "size": "s",
-    "website": "https://www.hypercore.ai",
-    "careers": null,
-    "linkedin": "hypercore-ai",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Lidwave": {
-    "category": "Automotive",
-    "size": "xs",
-    "website": "https://www.lidwave.com/",
-    "careers": null,
-    "linkedin": "lidwaveil",
-    "cities": [
-      "ירושלים"
     ]
   },
   "Imagen": {
@@ -4537,16 +4467,6 @@
     "website": "https://scytale.ai/",
     "careers": null,
     "linkedin": "scytale-ai",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Grain": {
-    "category": "Fintech",
-    "size": "s",
-    "website": "https://www.grainfinance.co/",
-    "careers": null,
-    "linkedin": "grainfinance",
     "cities": [
       "תל אביב-יפו"
     ]
@@ -4771,16 +4691,6 @@
       "אור יהודה"
     ]
   },
-  "Alison.ai": {
-    "category": "Productivity",
-    "size": "s",
-    "website": "https://www.alison.ai",
-    "careers": null,
-    "linkedin": "alison-ai",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
   "Mentee Robotics": {
     "category": "Robotics & Automation",
     "size": "s",
@@ -4811,22 +4721,22 @@
       "מיתר"
     ]
   },
-  "AISAP": {
-    "category": "Health",
-    "size": "s",
-    "website": "https://www.aisap.ai/",
-    "careers": null,
-    "linkedin": "aisap.ai",
-    "cities": [
-      "רמת גן"
-    ]
-  },
   "Utila": {
     "category": "Fintech",
     "size": "s",
     "website": "https://utila.io/",
     "careers": null,
     "linkedin": "utila-io",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
+  "Wand AI": {
+    "category": "AI/ML",
+    "size": "m",
+    "website": "https://wand.ai/",
+    "careers": null,
+    "linkedin": "wand1",
     "cities": [
       "תל אביב-יפו"
     ]
@@ -4871,6 +4781,16 @@
       "תל אביב-יפו"
     ]
   },
+  "Zenzap": {
+    "category": "Telecommunications",
+    "size": "s",
+    "website": "https://www.zenzap.co",
+    "careers": null,
+    "linkedin": "zenzap",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
   "Dream Security": {
     "category": "Cybersecurity",
     "size": "m",
@@ -4879,6 +4799,16 @@
     "linkedin": "dreamsecurity",
     "cities": [
       "רמת גן"
+    ]
+  },
+  "Vinst": {
+    "category": "Health",
+    "size": "xs",
+    "website": "https://www.vinst.me/",
+    "careers": null,
+    "linkedin": "vinst-me",
+    "cities": [
+      "קריית אונו"
     ]
   },
   "Zafran Security": {
@@ -4899,16 +4829,6 @@
     "linkedin": "sweet-security",
     "cities": [
       "רעננה"
-    ]
-  },
-  "Miggo Security": {
-    "category": "Cybersecurity",
-    "size": "s",
-    "website": "https://www.miggo.io/",
-    "careers": null,
-    "linkedin": "miggo-security",
-    "cities": [
-      "תל אביב-יפו"
     ]
   },
   "Pointfive": {
@@ -4991,6 +4911,16 @@
       "ראש פינה"
     ]
   },
+  "Genway": {
+    "category": "Productivity",
+    "size": "xs",
+    "website": "https://www.genway.ai",
+    "careers": "https://www.genway.ai/career",
+    "linkedin": "genwayai",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
   "Draftt": {
     "category": "Productivity",
     "size": "xs",
@@ -4999,6 +4929,16 @@
     "linkedin": "draftt",
     "cities": [
       "גבעתיים"
+    ]
+  },
+  "Sola Security": {
+    "category": "Cybersecurity",
+    "size": "xs",
+    "website": "https://sola.security",
+    "careers": "https://sola.security/careers/",
+    "linkedin": "sola-security",
+    "cities": [
+      "תל אביב-יפו"
     ]
   },
   "Twine": {
@@ -5041,6 +4981,16 @@
       "רמת גן"
     ]
   },
+  "Israel Shipyards": {
+    "category": "Aerospace",
+    "size": "m",
+    "website": "https://www.israel-shipyards.com/",
+    "careers": null,
+    "linkedin": "israel-shipyards",
+    "cities": [
+      "חיפה"
+    ]
+  },
   "Synergy Cables": {
     "category": "Telecommunications",
     "size": "s",
@@ -5066,577 +5016,117 @@
       "ירושלים"
     ]
   },
-  "KLA": {
-    "category": "Robotics & Automation",
-    "size": "l",
-    "website": "https://www.kla.com/",
-    "careers": "https://www.kla.com/careers",
-    "linkedin": "klacorp",
+  "Dream": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "מגדל העמק"
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "DRS RADA Technologies": {
-    "category": "Aerospace",
-    "size": "l",
-    "website": "https://www.rada.com",
-    "careers": "https://www.drsrada.com/careers",
-    "linkedin": "drsradatechnologies",
+  "Cisco": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "נתניה"
+      "Caesarea, Haifa District, Israel"
     ]
   },
-  "TAT Technologies": {
-    "category": "Aerospace",
-    "size": "l",
-    "website": "https://tat-technologies.com/",
-    "careers": "https://tat-technologies.com/careers/",
-    "linkedin": "tat-technologies-group",
+  "AppCard, Inc.": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "קריית גת"
+      "Hod HaSharon, Center District, Israel"
     ]
   },
-  "NICE": {
-    "category": "Cybersecurity",
-    "size": "l",
-    "website": "https://www.nice.com/",
-    "careers": "https://www.nice.com/careers",
-    "linkedin": "nice-systems",
+  "WEKA": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "רעננה"
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "BMC Software": {
-    "category": "AI/ML",
-    "size": "l",
-    "website": "https://www.bmc.com/",
-    "careers": "https://www.bmc.com/careers/careers.html",
-    "linkedin": "bmc-software",
+  "Check Point Software": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "תל אביב-יפו"
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "ThirdEye Systems": {
-    "category": "AI/ML",
-    "size": "s",
-    "website": "https://thirdeye-systems.com/",
-    "careers": "https://thirdeye-systems.com/careers/",
-    "linkedin": "third-eye-systems-ltd-",
+  "Dialog": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "נתניה"
+      "South District, Israel"
     ]
   },
-  "Gilat Satellite Networks": {
-    "category": "Telecommunications",
-    "size": "l",
-    "website": "https://gilat.com/",
-    "careers": "https://gilat.com/career/",
-    "linkedin": "gilat-satellite-networks",
+  "NOL8": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "פתח תקווה"
+      "Herzliya, Tel Aviv District, Israel"
     ]
   },
-  "Verifone": {
-    "category": "Telecommunications",
-    "size": "l",
-    "website": "https://verifone.com/",
-    "careers": null,
-    "linkedin": "verifone",
+  "Unity": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "ראש העין"
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Thales": {
-    "category": "Cybersecurity",
-    "size": "m",
-    "website": "https://www.thalesgroup.com",
-    "careers": "https://careers.thalesgroup.com/global/en/home",
-    "linkedin": "thales",
+  "Cross River": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "פתח תקווה"
+      "West Jerusalem, Jerusalem District, Israel"
     ]
   },
-  "Silicom": {
-    "category": "Telecommunications",
-    "size": "l",
-    "website": "https://www.silicom-usa.com",
-    "careers": null,
-    "linkedin": "silicom",
+  "Gotfriends": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "כפר סבא"
+      "Binyamina - Givat Ada, Haifa District, Israel"
     ]
   },
-  "Tower Semiconductor": {
-    "category": "Semiconductors",
-    "size": "l",
-    "website": "https://towersemi.com/",
-    "careers": "https://careers.towersemi.com/",
-    "linkedin": "tower-semiconductor",
+  "Figma": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
     "cities": [
-      "מגדל העמק"
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Rafael Advanced Defense Systems": {
-    "category": "Aerospace",
-    "size": "l",
-    "website": "https://www.rafael.co.il/",
-    "careers": null,
-    "linkedin": "rafael-advanced-defense-systems-official",
-    "cities": [
-      "חיפה"
-    ]
-  },
-  "Lumenis": {
-    "category": "Health",
-    "size": "l",
-    "website": "https://lumenis.com/",
-    "careers": null,
-    "linkedin": "lumenis",
-    "cities": [
-      "יוקנעם עילית"
-    ]
-  },
-  "Check Point Software Technologies": {
-    "category": "Cybersecurity",
-    "size": "l",
-    "website": "https://www.checkpoint.com/",
-    "careers": "https://careers.checkpoint.com/",
-    "linkedin": "check-point-software-technologies",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "UST": {
-    "category": "Productivity",
-    "size": "xl",
-    "website": "https://www.ust.com/en/innovation/spark",
-    "careers": null,
-    "linkedin": "ustglobal",
-    "cities": [
-      "קיסריה"
-    ]
-  },
-  "Elbit Systems": {
-    "category": "Aerospace",
-    "size": "l",
-    "website": "https://elbitsystems.com/",
-    "careers": null,
-    "linkedin": "elbit-systems-ltd",
-    "cities": [
-      "חיפה"
-    ]
-  },
-  "ACS Motion Control": {
-    "category": "Robotics & Automation",
-    "size": "m",
-    "website": "https://www.acsmotioncontrol.com/",
-    "careers": "https://acsmotioncontrol.com/careers/",
-    "linkedin": "acs-motion-control",
-    "cities": [
-      "יקנעם עילית"
-    ]
-  },
-  "RADCOM": {
-    "category": "Telecommunications",
-    "size": "l",
-    "website": "https://radcom.com/",
-    "careers": null,
-    "linkedin": "radcom",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "ADAMA Agricultural Solutions": {
-    "category": "Health",
-    "size": "l",
-    "website": "https://www.adama.com/",
-    "careers": "https://www.adama.com/en/careers",
-    "linkedin": "adama-ltd",
-    "cities": [
-      "באר שבע"
-    ]
-  },
-  "AudioCodes": {
-    "category": "Telecommunications",
-    "size": "l",
-    "website": "https://www.audiocodes.com/",
-    "careers": "https://www.audiocodes.com/careers",
-    "linkedin": "audiocodes",
-    "cities": [
-      "ראש העין"
-    ]
-  },
-  "Radware": {
-    "category": "Cybersecurity",
-    "size": "l",
-    "website": "https://www.radware.com/",
-    "careers": "https://www.radware.com/careers/",
-    "linkedin": "radware",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Johnson & Johnson": {
-    "category": "Health",
-    "size": "xl",
-    "website": "https://www.jnj.com/",
-    "careers": "https://www.careers.jnj.com/",
-    "linkedin": "johnson-&-johnson",
-    "cities": [
-      "שפיים"
-    ]
-  },
-  "AT&T": {
-    "category": "Telecommunications",
-    "size": "xl",
-    "website": "https://il.att.com/",
-    "careers": "https://www.att.jobs/",
-    "linkedin": "at-t-israel-r-d-center",
-    "cities": [
-      "קריית שדה התעופה"
-    ]
-  },
-  "Samsung Semiconductors": {
-    "category": "Semiconductors",
-    "size": "xl",
-    "website": "https://www.samsung.com",
-    "careers": "https://semiconductor.samsung.com/about-us/careers/",
-    "linkedin": "samsungsemiconductor",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "ARM": {
-    "category": "Semiconductors",
-    "size": "m",
-    "website": "https://www.arm.com",
-    "careers": null,
-    "linkedin": "arm",
-    "cities": [
-      "רעננה"
-    ]
-  },
-  "Padagis": {
-    "category": "Health",
-    "size": "l",
-    "website": "https://www.padagis.com/",
-    "careers": "https://www.padagis.com/careers/",
-    "linkedin": "padagis-llc",
-    "cities": [
-      "שוהם"
-    ]
-  },
-  "Aeronautics": {
-    "category": "Aerospace",
-    "size": "l",
-    "website": "https://www.aeronautics-sys.com/",
-    "careers": null,
-    "linkedin": "aeronautics",
-    "cities": [
-      "יבנה"
-    ]
-  },
-  "NetApp": {
-    "category": "Cloud Computing",
-    "size": "m",
-    "website": "https://www.netapp.com/",
-    "careers": "https://careers.netapp.com/",
-    "linkedin": "netapp",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "OmniTelecom": {
-    "category": "Telecommunications",
-    "size": "m",
-    "website": "http://www.omnitelecom.com",
-    "careers": null,
-    "linkedin": "omnitelecom",
-    "cities": [
-      "רמת גן"
-    ]
-  },
-  "Safer Place": {
-    "category": "Cybersecurity",
-    "size": "s",
-    "website": "https://saferplace.com/",
-    "careers": null,
-    "linkedin": "safer-place-ltd-",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "MoovingON": {
-    "category": "Cloud Computing",
-    "size": "s",
-    "website": "https://www.moovingon.com/",
-    "careers": "https://www.moovingon.com/jobs/",
-    "linkedin": "moovingon",
-    "cities": [
-      "נשר"
-    ]
-  },
-  "Inuitive": {
-    "category": "AI/ML",
-    "size": "m",
-    "website": "https://www.inuitive-tech.com/",
-    "careers": "https://www.inuitive-tech.com/careers/",
-    "linkedin": "inuitive",
-    "cities": [
-      "רעננה"
-    ]
-  },
-  "IRONSCALES": {
-    "category": "Cybersecurity",
-    "size": "m",
-    "website": "https://ironscales.com/",
-    "careers": null,
-    "linkedin": "ironscales",
-    "cities": [
-      "רמת גן"
-    ]
-  },
-  "Arbox": {
-    "category": "Productivity",
-    "size": "s",
-    "website": "https://arboxapp.com",
-    "careers": null,
-    "linkedin": "arbox",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Webiks": {
-    "category": "AI/ML",
-    "size": "m",
-    "website": "https://webiks.com/",
-    "careers": "https://webiks.com/careers",
-    "linkedin": "webiks",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Mize": {
-    "category": "E-commerce & Retail",
-    "size": "m",
-    "website": "https://mize.tech",
-    "careers": null,
-    "linkedin": "mizetech",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Bringoz Technologies": {
-    "category": "Robotics & Automation",
-    "size": "m",
-    "website": "https://www.bringoz.com/",
-    "careers": "https://www.bringoz.com/careers/",
-    "linkedin": "bringoz",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Rail Vision": {
-    "category": "AI/ML",
-    "size": "m",
-    "website": "https://railvision.io/",
-    "careers": "https://railvision.io/careers/",
-    "linkedin": "rail-vision",
-    "cities": [
-      "רעננה"
-    ]
-  },
-  "DormoTech Medical": {
-    "category": "Health",
-    "size": "xs",
-    "website": "https://www.dormotech.com/",
-    "careers": null,
-    "linkedin": "dormotech",
-    "cities": [
-      "עפולה"
-    ]
-  },
-  "Kissterra": {
-    "category": "AdTech",
-    "size": "m",
-    "website": "https://kissterra.com/",
-    "careers": "https://kissterra.com/careers",
-    "linkedin": "kissterra",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Nexite": {
-    "category": "E-commerce & Retail",
-    "size": "m",
-    "website": "https://nexite.io/",
-    "careers": null,
-    "linkedin": "nexiteio",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "4Cast": {
-    "category": "Cybersecurity",
-    "size": "s",
-    "website": "https://4cast-solutions.com",
-    "careers": null,
-    "linkedin": "4cast-ai",
-    "cities": [
-      "פתח תקווה"
-    ]
-  },
-  "nT-Tao": {
-    "category": "Sustainable Technology",
-    "size": "s",
-    "website": "https://www.nt-tao.com/",
-    "careers": null,
-    "linkedin": "nt-tao",
-    "cities": [
-      "הוד השרון"
-    ]
-  },
-  "Tasq Technologies": {
-    "category": "Productivity",
-    "size": "s",
-    "website": "https://www.tasq.ai/",
-    "careers": null,
-    "linkedin": "tasq-ai",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Lightrun": {
-    "category": "Productivity",
-    "size": "m",
-    "website": "https://lightrun.com/",
-    "careers": null,
-    "linkedin": "lightruntech",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "GroWings": {
-    "category": "Robotics & Automation",
-    "size": "s",
-    "website": "https://www.growings.com",
-    "careers": null,
-    "linkedin": "growings-ltd",
-    "cities": [
-      "קדימה צורן"
-    ]
-  },
-  "Second Nature AI": {
-    "category": "AI/ML",
-    "size": "s",
-    "website": "https://secondnature.ai/",
-    "careers": null,
-    "linkedin": "second-nature-ai",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Mitiga": {
-    "category": "Cybersecurity",
-    "size": "m",
-    "website": "https://www.mitiga.io/",
-    "careers": null,
-    "linkedin": "mitiga-io",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Wand AI": {
-    "category": "AI/ML",
-    "size": "m",
-    "website": "https://wand.ai/",
-    "careers": null,
-    "linkedin": "wand1",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Zenzap": {
-    "category": "Telecommunications",
-    "size": "s",
-    "website": "https://www.zenzap.co",
-    "careers": null,
-    "linkedin": "zenzap",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Vinst": {
-    "category": "Health",
-    "size": "xs",
-    "website": "https://www.vinst.me/",
-    "careers": null,
-    "linkedin": "vinst-me",
-    "cities": [
-      "קריית אונו"
-    ]
-  },
-  "Genway": {
-    "category": "Productivity",
-    "size": "xs",
-    "website": "https://www.genway.ai",
-    "careers": "https://www.genway.ai/career",
-    "linkedin": "genwayai",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Sola Security": {
-    "category": "Cybersecurity",
-    "size": "xs",
-    "website": "https://sola.security",
-    "careers": "https://sola.security/careers/",
-    "linkedin": "sola-security",
-    "cities": [
-      "תל אביב-יפו"
-    ]
-  },
-  "Israel Shipyards": {
-    "category": "Aerospace",
-    "size": "m",
-    "website": "https://www.israel-shipyards.com/",
-    "careers": null,
-    "linkedin": "israel-shipyards",
-    "cities": [
-      "חיפה"
-    ]
-  },
-  "ICL": {
-    "category": "Sustainable Technology",
-    "size": "l",
-    "website": "https://www.icl-group.com/",
-    "careers": "https://careers.icl-group.com/",
-    "linkedin": "icl-group",
-    "cities": [
-      "באר שבע"
-    ]
-  },
-  "IMCO Industries": {
-    "category": "Cybersecurity",
-    "size": "l",
-    "website": "https://www.imco-ind.com",
-    "careers": "https://imco-ind.com/careers/",
-    "linkedin": "imco-industried-ltd.",
-    "cities": [
-      "נשר"
-    ]
-  },
-  "Mego Afek": {
-    "category": "Health",
-    "size": "m",
-    "website": "https://www.megoafek.com",
-    "careers": "https://www.megoafek.com/career",
-    "linkedin": "mego-afek-ac-ltd",
-    "cities": [
-      "אפק"
-    ]
-  },
-  "Connected Algeria": {
+  "Intezer": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -5644,6 +5134,266 @@
     "linkedin": "",
     "cities": [
       "Tel Aviv District, Israel"
+    ]
+  },
+  "Classiq": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "Immunai": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Ramat Gan, Tel Aviv District, Israel"
+    ]
+  },
+  "Chainalysis": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Tangos": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "Glassbox": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Petah Tikva, Center District, Israel"
+    ]
+  },
+  "Lumenis": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Yokneam Ilit, North District, Israel"
+    ]
+  },
+  "Optimum": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Yokneam Ilit, North District, Israel"
+    ]
+  },
+  "Elbit Systems Israel": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Ramat Gan, Tel Aviv District, Israel"
+    ]
+  },
+  "Nogamy": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Center District, Israel"
+    ]
+  },
+  "Stealth Startup": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "Legato AI": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Modellama": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Raanana, Center District, Israel"
+    ]
+  },
+  "NVIDIA": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "SAS ISRAEL": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Herzliya, Tel Aviv District, Israel"
+    ]
+  },
+  "Commit": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Petah Tikva, Center District, Israel"
+    ]
+  },
+  "Nimble": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Qodo": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Stealth AI Startup": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "Torq": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Medulla": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "comblack": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Center District, Israel"
+    ]
+  },
+  "InfinityLabs R&D": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "QualityAI": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Arbe": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Sentrycs | Counter-Drone Solutions Adapting at the Speed of Threats": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "HR Hadarly": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Petah Tikva, Center District, Israel"
     ]
   },
   "Jobist": {
@@ -5656,14 +5406,194 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "NVIDIA": {
+  "Yael Korentec Technologies": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Yokneam Ilit, North District, Israel"
+      "Holon, Tel Aviv District, Israel"
+    ]
+  },
+  "INGIMA": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Center District, Israel"
+    ]
+  },
+  "Gini-Apps": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "no company name": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Center District, Israel"
+    ]
+  },
+  "GE HealthCare": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Haifa, Haifa District, Israel"
+    ]
+  },
+  "MRL Consulting Group | Global Niche Technology Recruitment": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "MDA Space": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Rehovot, Center District, Israel"
+    ]
+  },
+  "PepsiCo": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Kfar Saba, Center District, Israel"
+    ]
+  },
+  "BizTalent": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "Mastercard": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Ramat Gan, Tel Aviv District, Israel"
+    ]
+  },
+  "Tenengroup Ltd.": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "SQLink Group": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Center District, Israel"
+    ]
+  },
+  "J. MARK INTERIORS": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "West Jerusalem, Jerusalem District, Israel"
+    ]
+  },
+  "GAV Systems Group": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Karmiel, North District, Israel"
+    ]
+  },
+  "Delta Galil Industries": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Karmiel, North District, Israel"
+    ]
+  },
+  "V.Source": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "flō Optics": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Petah Tikva, Center District, Israel"
+    ]
+  },
+  "GitLab": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Israel"
+    ]
+  },
+  "CBRE": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Bnei Brak, Tel Aviv District, Israel"
     ]
   },
   "Corephotonics Ltd": {
@@ -5686,14 +5616,34 @@
       "Modiin-Maccabim-Reut, Center District, Israel"
     ]
   },
-  "Cisco": {
+  "Nuvoton Technology Israel Ltd": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Caesarea, Haifa District, Israel"
+      "Herzliya, Tel Aviv District, Israel"
+    ]
+  },
+  "ACS Motion Control": {
+    "category": "Robotics & Automation",
+    "size": "m",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "יקנעם עילית"
+    ]
+  },
+  "Rafael Advanced Defense Systems": {
+    "category": "Aerospace",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "חיפה"
     ]
   },
   "Salesforce": {
@@ -5716,16 +5666,6 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Antidote Health": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Ramat Gan, Tel Aviv District, Israel"
-    ]
-  },
   "Shahar": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -5746,16 +5686,6 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Galil Software Ltd.": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv District, Israel"
-    ]
-  },
   "Jurni": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -5764,6 +5694,16 @@
     "linkedin": "",
     "cities": [
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Maof - מעוף": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Petah Tikva, Center District, Israel"
     ]
   },
   "Alice (Formerly ActiveFence)": {
@@ -5796,17 +5736,17 @@
       "Herzliya, Tel Aviv District, Israel"
     ]
   },
-  "Triple Whale": {
+  "Octally Integration": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Jerusalem District, Israel"
+      "West Jerusalem, Jerusalem District, Israel"
     ]
   },
-  "Yael Group": {
+  "Galil Software Ltd.": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -5814,26 +5754,6 @@
     "linkedin": "",
     "cities": [
       "Tel Aviv District, Israel"
-    ]
-  },
-  "Nimble": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
-  "QualityAI": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Yokneam Ilit, North District, Israel"
     ]
   },
   "Log-On Software": {
@@ -5856,36 +5776,6 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Yael Korentec Technologies": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Holon, Tel Aviv District, Israel"
-    ]
-  },
-  "Gotfriends": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Center District, Israel"
-    ]
-  },
-  "INGIMA": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Center District, Israel"
-    ]
-  },
   "West Pharmaceutical Services": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -5906,27 +5796,17 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Bariks Health": {
+  "Tnuva": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Sderot, South District, Israel"
+      "North District, Israel"
     ]
   },
-  "Aitech Systems": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Kfar Saba, Center District, Israel"
-    ]
-  },
-  "Citymedia": {
+  "Alstom": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -5934,6 +5814,26 @@
     "linkedin": "",
     "cities": [
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "HR Home": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Haifa, Haifa District, Israel"
+    ]
+  },
+  "Nextpower": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Ahihud, North District, Israel"
     ]
   },
   "HiO": {
@@ -5944,16 +5844,6 @@
     "linkedin": "",
     "cities": [
       "Tel Aviv District, Israel"
-    ]
-  },
-  "Stealth Startup": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Raanana, Center District, Israel"
     ]
   },
   "Mobile Group Ltd.": {
@@ -5996,16 +5886,6 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Delta Galil Industries": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Caesarea, Haifa District, Israel"
-    ]
-  },
   "Hillcrest Labs, acquired by CEVA": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6017,16 +5897,6 @@
     ]
   },
   "Confidential": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv District, Israel"
-    ]
-  },
-  "LightSolver": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -6056,16 +5926,6 @@
       "Kfar Saba, Center District, Israel"
     ]
   },
-  "Core Security": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv District, Israel"
-    ]
-  },
   "W Hotels": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6074,6 +5934,26 @@
     "linkedin": "",
     "cities": [
       "Herzliya, Tel Aviv District, Israel"
+    ]
+  },
+  "Plus500™": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Haifa, Haifa District, Israel"
+    ]
+  },
+  "UST": {
+    "category": "Productivity",
+    "size": "xl",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "קיסריה"
     ]
   },
   "Infinidat": {
@@ -6104,16 +5984,6 @@
     "linkedin": "",
     "cities": [
       "Israel"
-    ]
-  },
-  "ASUS": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Petah Tikva, Center District, Israel"
     ]
   },
   "Personetics": {
@@ -6176,27 +6046,37 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
+  "KLA": {
+    "category": "Robotics & Automation",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "מגדל העמק"
+    ]
+  },
+  "Thales": {
+    "category": "Cybersecurity",
+    "size": "m",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "פתח תקווה"
+    ]
+  },
+  "ARM": {
+    "category": "Semiconductors",
+    "size": "m",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "רעננה"
+    ]
+  },
   "Snappy": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
-  "AppCard, Inc.": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Hod HaSharon, Center District, Israel"
-    ]
-  },
-  "Dream": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -6224,6 +6104,16 @@
     "linkedin": "",
     "cities": [
       "Ramat Gan, Tel Aviv District, Israel"
+    ]
+  },
+  "NICE": {
+    "category": "Cybersecurity",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "רעננה"
     ]
   },
   "Applied Materials - Israel": {
@@ -6256,16 +6146,6 @@
       "Herzliya, Tel Aviv District, Israel"
     ]
   },
-  "TAPI": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
   "Roche": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6276,7 +6156,7 @@
       "Hod HaSharon, Center District, Israel"
     ]
   },
-  "Workday": {
+  "Casa Labs": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -6294,26 +6174,6 @@
     "linkedin": "",
     "cities": [
       "Center District, Israel"
-    ]
-  },
-  "evoke": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Center District, Israel"
-    ]
-  },
-  "MedDev Soft": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Ramot Menashe, North District, Israel"
     ]
   },
   "Jobgether": {
@@ -6334,6 +6194,16 @@
     "linkedin": "",
     "cities": [
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "SIG SAUER, Inc.": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Beit Nehemya, Center District, Israel"
     ]
   },
   "Jacobs": {
@@ -6366,6 +6236,16 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
+  "DRS RADA Technologies": {
+    "category": "Aerospace",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "נתניה"
+    ]
+  },
   "NiCE": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6386,6 +6266,26 @@
       "Herzliya, Tel Aviv District, Israel"
     ]
   },
+  "Elastic": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Israel"
+    ]
+  },
+  "Check Point Software Technologies": {
+    "category": "Cybersecurity",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "תל אביב-יפו"
+    ]
+  },
   "ScanMaster Systems (IRT)": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6394,6 +6294,26 @@
     "linkedin": "",
     "cities": [
       "Rosh HaAyin, Center District, Israel"
+    ]
+  },
+  "Elbit Systems": {
+    "category": "Aerospace",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "חיפה"
+    ]
+  },
+  "AudioCodes": {
+    "category": "Telecommunications",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "ראש העין"
     ]
   },
   "Akeyless Security": {
@@ -6424,16 +6344,6 @@
     "linkedin": "",
     "cities": [
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
-  "GE HealthCare": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Haifa, Haifa District, Israel"
     ]
   },
   "ZEDGE": {
@@ -6506,16 +6416,6 @@
       "Tel Aviv District, Israel"
     ]
   },
-  "Nogamy": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Center District, Israel"
-    ]
-  },
   "Apple": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6566,6 +6466,16 @@
       "Beer Yaakov, Center District, Israel"
     ]
   },
+  "Facetune": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Jerusalem District, Israel"
+    ]
+  },
   "Pacaya HR Experts": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6586,14 +6496,14 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "comblack": {
+  "Dell Technologies": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Center District, Israel"
+      "Herzliya, Tel Aviv District, Israel"
     ]
   },
   "Moveo Source": {
@@ -6636,16 +6546,6 @@
       "Tel Aviv District, Israel"
     ]
   },
-  "HR Home": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Yokneam Ilit, North District, Israel"
-    ]
-  },
   "Manpower Israel": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6656,14 +6556,14 @@
       "Or Akiva, Haifa District, Israel"
     ]
   },
-  "Maof - מעוף": {
+  "MKS Inc.": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Or Yehuda, Tel Aviv District, Israel"
+      "Karmiel, North District, Israel"
     ]
   },
   "Talent-HR": {
@@ -6726,16 +6626,6 @@
       "North District, Israel"
     ]
   },
-  "Plus500™": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Haifa, Haifa District, Israel"
-    ]
-  },
   "Slice | Global Equity": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6786,14 +6676,24 @@
       "Kiryat Gat, South District, Israel"
     ]
   },
-  "Deloitte": {
+  "EY": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv District, Israel"
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "ADAMA Agricultural Solutions": {
+    "category": "Health",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "באר שבע"
     ]
   },
   "Arm": {
@@ -6806,34 +6706,34 @@
       "Raanana, Center District, Israel"
     ]
   },
-  "Elastic": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "Radware": {
+    "category": "Cybersecurity",
+    "size": "l",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Israel"
+      "תל אביב-יפו"
     ]
   },
-  "Wiz (a Google Company)": {
+  "Second Nature": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+      "Tel Aviv District, Israel"
     ]
   },
-  "IAI - Israel Aerospace Industries": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "Tower Semiconductor": {
+    "category": "Semiconductors",
+    "size": "l",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Lod, Center District, Israel"
+      "מגדל העמק"
     ]
   },
   "Sela": {
@@ -6856,17 +6756,7 @@
       "Tel Aviv District, Israel"
     ]
   },
-  "Dell Technologies": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Herzliya, Tel Aviv District, Israel"
-    ]
-  },
-  "Confidencial": {
+  "Fig Security": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -6906,14 +6796,24 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "TAIRC": {
+  "Base44": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Or HaNer, South District, Israel"
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
+  "Deloitte": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv District, Israel"
     ]
   },
   "Experis Israel": {
@@ -6936,26 +6836,6 @@
       "Tel Aviv District, Israel"
     ]
   },
-  "Dialog": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Center District, Israel"
-    ]
-  },
-  "Novee Security": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
   "Pearson": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -6964,16 +6844,6 @@
     "linkedin": "",
     "cities": [
       "Israel"
-    ]
-  },
-  "SQLink Group": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv District, Israel"
     ]
   },
   "Dash Security": {
@@ -7016,26 +6886,6 @@
       "Hod HaSharon, Center District, Israel"
     ]
   },
-  "Aran R&D": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Modiin-Maccabim-Reut, Center District, Israel"
-    ]
-  },
-  "Base44": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
   "Upwind Security": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -7066,6 +6916,16 @@
       "Holon, Tel Aviv District, Israel"
     ]
   },
+  "Wiz (a Google Company)": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    ]
+  },
   "Innodata Inc.": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -7074,16 +6934,6 @@
     "linkedin": "",
     "cities": [
       "Israel"
-    ]
-  },
-  "WEKA": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
   "Arad Technologies": {
@@ -7166,14 +7016,14 @@
       "Ramat Gan, Tel Aviv District, Israel"
     ]
   },
-  "Edikted": {
+  "Clarivate": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Ramat Gan, Tel Aviv District, Israel"
+      "Jerusalem District, Israel"
     ]
   },
   "TeraSky": {
@@ -7186,7 +7036,7 @@
       "Petah Tikva, Center District, Israel"
     ]
   },
-  "Ingenio": {
+  "Shavit Software": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
@@ -7196,14 +7046,24 @@
       "Tel Aviv District, Israel"
     ]
   },
-  "Figma": {
+  "Yael Group": {
     "category": "LinkedIn N/A",
     "size": "",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+      "Tel Aviv District, Israel"
+    ]
+  },
+  "Astera Labs": {
+    "category": "LinkedIn N/A",
+    "size": "",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "Haifa District, Israel"
     ]
   },
   "Doona": {
@@ -7236,26 +7096,6 @@
       "Tel Aviv-Yafo, Tel Aviv District, Israel"
     ]
   },
-  "Shevet Binyamin | שבט בנימין": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Holon, Tel Aviv District, Israel"
-    ]
-  },
-  "Regus": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
   "Houzz": {
     "category": "LinkedIn N/A",
     "size": "",
@@ -7264,156 +7104,6 @@
     "linkedin": "",
     "cities": [
       "Israel"
-    ]
-  },
-  "Shavit Software": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv District, Israel"
-    ]
-  },
-  "CONTROP Precision Technologies Ltd.": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Kfar Saba, Center District, Israel"
-    ]
-  },
-  "ZOLL Medical Corporation": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Haifa, Haifa District, Israel"
-    ]
-  },
-  "Check Point Software": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
-  "Elbit Systems Israel": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Netanya, Center District, Israel"
-    ]
-  },
-  "groundcover": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
-  "Remedio": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv District, Israel"
-    ]
-  },
-  "Wayve": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Herzliya, Tel Aviv District, Israel"
-    ]
-  },
-  "Unity": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
-  "FLOLIVE®": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Bnei Brak, Tel Aviv District, Israel"
-    ]
-  },
-  "Discount Bank בנק דיסקונט": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Rishon LeZion, Center District, Israel"
-    ]
-  },
-  "Prime Video & Amazon MGM Studios": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
-    ]
-  },
-  "Extreme": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Center District, Israel"
-    ]
-  },
-  "Flashy": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "Israel"
-    ]
-  },
-  "Cross River": {
-    "category": "LinkedIn N/A",
-    "size": "",
-    "website": "",
-    "careers": "",
-    "linkedin": "",
-    "cities": [
-      "West Jerusalem, Jerusalem District, Israel"
     ]
   },
   "Credo": {
@@ -7426,104 +7116,134 @@
       "Modiin-Maccabim-Reut, Center District, Israel"
     ]
   },
-  "Nisha - נישה": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "ThirdEye Systems": {
+    "category": "AI/ML",
+    "size": "s",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Shoham, Center District, Israel"
+      "נתניה"
     ]
   },
-  "360UP": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "ICL": {
+    "category": "Sustainable Technology",
+    "size": "l",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv District, Israel"
+      "באר שבע"
     ]
   },
-  "Ethosia": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "BMC Software": {
+    "category": "AI/ML",
+    "size": "l",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Modiin-Maccabim-Reut, Center District, Israel"
+      "תל אביב-יפו"
     ]
   },
-  "SHOUT.GROUP": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "Verifone": {
+    "category": "Telecommunications",
+    "size": "l",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+      "ראש העין"
     ]
   },
-  "GitLab": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "Johnson & Johnson": {
+    "category": "Health",
+    "size": "xl",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Israel"
+      "שפיים"
     ]
   },
-  "Planet Nine": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "Mego Afek": {
+    "category": "Health",
+    "size": "m",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv-Yafo, Tel Aviv District, Israel"
+      "אפק"
     ]
   },
-  "Bynet Data Communications": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "IMCO Industries": {
+    "category": "Cybersecurity",
+    "size": "l",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv District, Israel"
+      "נשר"
     ]
   },
-  "Ceva, Inc.": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "AT&T": {
+    "category": "Telecommunications",
+    "size": "xl",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Raanana, Center District, Israel"
+      "קריית שדה התעופה"
     ]
   },
-  "Asio Technologies": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "RADCOM": {
+    "category": "Telecommunications",
+    "size": "l",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Kfar Saba, Center District, Israel"
+      "תל אביב-יפו"
     ]
   },
-  "Hello Heart": {
-    "category": "LinkedIn N/A",
-    "size": "",
+  "Samsung Semiconductors": {
+    "category": "Semiconductors",
+    "size": "xl",
     "website": "",
     "careers": "",
     "linkedin": "",
     "cities": [
-      "Tel Aviv District, Israel"
+      "תל אביב-יפו"
+    ]
+  },
+  "Gilat Satellite Networks": {
+    "category": "Telecommunications",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "פתח תקווה"
+    ]
+  },
+  "TAT Technologies": {
+    "category": "Aerospace",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "קריית גת"
+    ]
+  },
+  "Silicom": {
+    "category": "Telecommunications",
+    "size": "l",
+    "website": "",
+    "careers": "",
+    "linkedin": "",
+    "cities": [
+      "כפר סבא"
     ]
   }
 }
