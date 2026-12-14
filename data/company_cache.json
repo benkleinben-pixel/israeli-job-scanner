@@ -1,5 +1,5 @@
 {
-  "_cached_at": "2026-12-14T00:35:10.802665+00:00",
+  "_cached_at": "2026-12-14T18:27:13.054203+00:00",
   "companies": {
     "Motorola Solutions": {
       "category": "Telecommunications",
@@ -7432,6 +7432,20 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": null,
+      "breezyId": null
+    },
+    "Innoviz Technologies": {
+      "category": "Cybersecurity",
+      "size": "l",
+      "website": "https://innoviz.tech/",
+      "careers": "https://innoviz.tech/careers",
+      "linkedin": "innoviz-technologies",
+      "cities": [
+        "Rosh Haayin"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": "innoviz/52.004",
       "breezyId": null
     }
   }
