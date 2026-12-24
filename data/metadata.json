@@ -1,13 +1,13 @@
 {
-  "lastRefresh": "2026-12-24T01:08:26.476017+00:00",
-  "totalJobs": 3955,
-  "totalCompanies": 730,
+  "lastRefresh": "2026-12-24T10:28:24.610636+00:00",
+  "totalJobs": 3778,
+  "totalCompanies": 698,
   "sources": {
+    "techmap": 3138,
     "linkedin": 473,
-    "techmap": 3314,
     "greenhouse": 102,
-    "lever": 66
+    "lever": 65
   },
-  "newSinceLastRefresh": 16,
-  "fetchDurationSeconds": 336.4
+  "newSinceLastRefresh": 265,
+  "fetchDurationSeconds": 2759.6
 }
