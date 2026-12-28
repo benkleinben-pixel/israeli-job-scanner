@@ -1,5 +1,5 @@
 {
-  "_cached_at": "2026-12-27T20:50:12.831378+00:00",
+  "_cached_at": "2026-12-28T00:46:55.403413+00:00",
   "companies": {
     "Motorola Solutions": {
       "category": "Telecommunications",
@@ -7120,6 +7120,48 @@
       "linkedin": "mego-afek-ac-ltd",
       "cities": [
         "אפק"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "AT&T": {
+      "category": "Telecommunications",
+      "size": "xl",
+      "website": "https://il.att.com/",
+      "careers": "https://www.att.jobs/",
+      "linkedin": "at-t-israel-r-d-center",
+      "cities": [
+        "קריית שדה התעופה"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "Samsung Semiconductors": {
+      "category": "Semiconductors",
+      "size": "xl",
+      "website": "https://www.samsung.com",
+      "careers": "https://semiconductor.samsung.com/about-us/careers/",
+      "linkedin": "samsungsemiconductor",
+      "cities": [
+        "תל אביב-יפו"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": null,
+      "breezyId": null
+    },
+    "ARM": {
+      "category": "Semiconductors",
+      "size": "m",
+      "website": "https://www.arm.com",
+      "careers": null,
+      "linkedin": "arm",
+      "cities": [
+        "רעננה"
       ],
       "greenhouseId": null,
       "leverId": null,
