@@ -1,5 +1,5 @@
 {
-  "_cached_at": "2026-12-29T21:59:37.660203+00:00",
+  "_cached_at": "2026-12-30T13:35:41.614596+00:00",
   "companies": {
     "Motorola Solutions": {
       "category": "Telecommunications",
@@ -7250,6 +7250,34 @@
       "greenhouseId": null,
       "leverId": null,
       "comeetId": null,
+      "breezyId": null
+    },
+    "Checkmarx": {
+      "category": "Cybersecurity",
+      "size": "l",
+      "website": "https://checkmarx.com/",
+      "careers": null,
+      "linkedin": "checkmarx",
+      "cities": [
+        "Ramat Gan"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": "checkmarx/C0.008",
+      "breezyId": null
+    },
+    "ThetaRay": {
+      "category": "Fintech",
+      "size": "m",
+      "website": "https://www.thetaray.com/",
+      "careers": null,
+      "linkedin": "thetaray",
+      "cities": [
+        "הוד השרון"
+      ],
+      "greenhouseId": null,
+      "leverId": null,
+      "comeetId": "thetaray/72.00F",
       "breezyId": null
     }
   }
